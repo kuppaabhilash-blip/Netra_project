@@ -1,4 +1,3 @@
-/* ===== Part 5: Rover data ===== */
 const rovers = [
     { id: "R-01", zone: "Library",      status: "Online", battery: 92, temperature: 32, sonar: 120, speed: 1.2, distance: 2.4 },
     { id: "R-02", zone: "Admin Block",  status: "Online", battery: 78, temperature: 35, sonar: 95,  speed: 0.9, distance: 1.8 },
@@ -9,9 +8,7 @@ const rovers = [
 ];
 
 let selectedRover = rovers[0];
-let historyData = [];   // used for the telemetry chart in Part 7
-
-/* ===== Fleet table ===== */
+let historyData = [];  
 function renderFleet() {
     const body = document.getElementById("fleet-body");
     const searchBox = document.getElementById("rover-search");
@@ -48,8 +45,6 @@ function renderFleet() {
         body.appendChild(row);
     });
 }
-
-/* ===== KPI cards ===== */
 function updateDashboard() {
     const online = rovers.filter(rover => rover.status === "Online").length;
     const averageBattery =
@@ -67,15 +62,11 @@ function updateDashboard() {
 
     renderFleet();
 }
-
-/* ===== Events ===== */
 const searchInput = document.getElementById("rover-search");
 if (searchInput) {
     searchInput.addEventListener("input", renderFleet);
 }
 window.addEventListener("load", updateDashboard);
-
-/* ===== Clock (existing code) ===== */
 function updateClock() {
     const clock = document.getElementById("clock");
     if (clock) {
