@@ -1,44 +1,47 @@
-* { 
-	box-sizing: border-box; 
-	margin: 0; 
-	padding: 0; 
+/* GLOBAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-html 
-{ 
-	scroll-behavior: smooth; 
-}
-[
-    
-]
-body 
-{ 
-	background: #08111f; 
-	color: #edf4ff; 
-	font-family: Arial, sans-serif; 
-	min-height: 100vh; 
+html {
+    scroll-behavior: smooth;
 }
 
-.top-header
-{
+body {
+    background: #08111f;
+    color: #edf4ff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* HEADER */
+
+.top-header {
     min-height: 82px;
     display: flex;
     align-items: center;
+    justify-content: space-between;
     padding: 15px 4%;
     background-color: #111f34;
     color: white;
     border-bottom: 1px solid #2a3d59;
     gap: 20px;
 }
-.banner
-{
-    display:flex;
+
+
+/* LOGO */
+
+.banner {
+    display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.logo
-{
+.logo {
     background: #287ee8;
     border-radius: 10px;
     padding: 12px 16px;
@@ -46,132 +49,416 @@ body
     font-weight: bold;
 }
 
-.banner h1
-{
+.banner h1 {
     color: #54a5ff;
     letter-spacing: 3px;
 }
 
-.banner p
-{
+.banner p {
     color: #91a8c5;
     font-size: 9px;
 }
 
-nav
-{
+
+/* NAVIGATION */
+
+nav {
     display: flex;
     gap: 20px;
 }
 
-nav a 
-{ 
-    color: #aebed3; 
-    text-decoration: none; 
-    font-size: 13px; 
+nav a {
+    color: #aebed3;
+    text-decoration: none;
+    font-size: 13px;
 }
 
-nav a:hover 
-{ 
-    color: #54a5ff; 
+nav a:hover {
+    color: #54a5ff;
 }
 
-.system-time
-{
+
+/* SYSTEM TIME */
+
+.system-time {
     display: flex;
     align-items: center;
-    gap:8px;
+    gap: 8px;
     color: #39d6a0;
     font-size: 11px;
 }
 
-.online-dot 
-{ 
-    width: 9px; 
-    height: 9px; 
-    background: #39d6a0; 
-    border-radius: 50%; 
+.online-dot {
+    width: 9px;
+    height: 9px;
+    background: #39d6a0;
+    border-radius: 50%;
 }
 
-#clock 
-{ 
-    color: white; 
-    margin-left: 10px; 
-    font-family: monospace; 
+#clock {
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
 }
 
-button 
-{ 
-    background: #287ee8; 
-    border: 0; 
-    color: white; 
-    padding: 12px 20px; 
-    border-radius: 8px; 
-    cursor: pointer; 
-    font-weight: bold; 
-} 
 
-/* Changes button colour when the mouse moves over it */ 
-button:hover 
-{ 
-    background: #1765c3; 
+/* BUTTON */
+
+button {
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
 }
 
-button, input, select 
-{ 
-    font-family: inherit; 
+button:hover {
+    background: #1765c3;
 }
-/* ================= MAIN PAGE ================= */ 
-/* Controls the spacing around the dashboard content */ 
-.page
-{
-padding: 35px 5%;
+
+button, input, select {
+    font-family: inherit;
 }
-/* Common paragraph colour inside the main page */ 
-.page p
-{
+
+
+/* MAIN PAGE */
+
+.page {
+    padding: 35px 5%;
+}
+
+.page p {
     color: #91a8c5;
 }
-/* ================= KPI CARDS ================= */ 
-/* Creates four columns for important dashboard statistics */ 
-.kpi-grid
-{
-display: grid;
-grid-template-columns: repeat(4, 1fr);
-gap: 16px;
-margin-bottom: 30px;
+
+
+/* KPI CARDS */
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
 }
-/* Common card and panel background */ 
-.kpi-card, .panel
-{
+
+.kpi-card, .panel {
     background: #14243a;
-    border: 1px soid #2a4262;
+    border: 1px solid #2a4262;
     border-radius: 12px;
 }
-/* KPI card spacing and animation */ 
-.kpi-card
-{
+
+.kpi-card {
     padding: 22px;
+    transition: transform 0.3s;
+}
+
+.kpi-card:hover {
     transform: translateY(-3px);
 }
-/* KPI card heading labels */ 
-.kpi-card span
-{
+
+.kpi-card span {
     color: #91a8c5;
     font-size: 10px;
     letter-spacing: 1px;
     font-weight: bold;
 }
-/* KPI numerical values */ 
-.kpi-card h2
-{
+
+.kpi-card h2 {
     color: #54a5ff;
     font-size: 29px;
     margin: 14px 8px;
 }
-/* KPI descriptions */ 
-.kpi-card p
-{
+
+.kpi-card p {
     color: #91a8c5;
     font-size: 12px;
+}
+
+
+/* FLEET OVERVIEW */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #91a8c5;
+}
+
+
+/* LIVE TAG */
+
+.live-tag {
+    color: #39d6a0;
+    background: #12382f;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+
+/* COMMON PANEL */
+
+.panel {
+    padding: 22px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+
+/* PANEL TITLE */
+
+.panel-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.panel-title h2, .panel h2 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.panel-title p {
+    color: #91a8c5;
+    font-size: 12px;
+}
+
+
+/* SEARCH BOX */
+
+#rover-search, .metric-heading select {
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+    outline: none;
+}
+
+#rover-search:focus {
+    border-color: #54a5ff;
+}
+
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #2a4262;
+    text-align: left;
+    font-size: 12px;
+}
+
+th {
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+td {
+    color: #dce8f8;
+}
+
+tbody tr {
+    cursor: pointer;
+}
+
+tbody tr:hover {
+    background: #1b304b;
+}
+
+tbody tr.selected-row {
+    background: #254568;
+    outline: 1px solid #438cff;
+}
+
+tbody td:nth-child(3) {
+    color: #39d6a0;
+    font-weight: bold;
+}
+
+
+/* TABLE NOTE */
+
+.table-note, .metric-note {
+    color: #91a8c5;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+
+/* ================================= */
+/* TELEMETRY AND CAMPUS ZONES */
+/* ================================= */
+
+
+/* TWO COLUMN DASHBOARD */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 18px;
+}
+
+
+/* METRIC HEADING */
+
+.metric-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 12px;
+}
+
+.metric-heading h3 {
+    font-size: 14px;
+}
+
+.metric-heading span {
+    color: #39d6a0;
+    font-size: 12px;
+}
+
+
+/* SENSOR GRID */
+
+.sensor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+
+/* SENSOR CARD */
+
+.sensor-card {
+    background: #1b304b;
+    border: 1px solid #2c4564;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.sensor-card span {
+    display: block;
+    color: #91a8c5;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.sensor-card strong {
+    color: #54a5ff;
+    font-size: 23px;
+}
+
+
+/* TELEMETRY CHART */
+
+#telemetry-chart {
+    width: 100%;
+    height: 260px;
+    display: block;
+    background: #101c2d;
+    border-radius: 8px;
+}
+
+
+/* CAMPUS ZONES GRID */
+
+.zone-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+
+/* ZONE CARD */
+
+.zone-card {
+    padding: 22px 12px;
+    text-align: center;
+    background: #1b304b;
+    border: 1px solid #2a4262;
+    border-radius: 10px;
+    color: #dce8f8;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .top-header {
+        flex-wrap: wrap;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .panel-title {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #rover-search {
+        width: 100%;
+    }
+
+    .page {
+        padding: 25px 4%;
+    }
+
+    .sensor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .zone-grid {
+        grid-template-columns: 1fr;
+    }
+
 }
